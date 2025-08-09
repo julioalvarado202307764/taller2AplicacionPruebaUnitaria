@@ -1,0 +1,14 @@
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\bin\Debug\net8.0\RegistroUsuariosConsola.exe
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\bin\Debug\net8.0\RegistroUsuariosConsola.deps.json
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\bin\Debug\net8.0\RegistroUsuariosConsola.runtimeconfig.json
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\bin\Debug\net8.0\RegistroUsuariosConsola.dll
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\bin\Debug\net8.0\RegistroUsuariosConsola.pdb
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.AssemblyInfoInputs.cache
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.AssemblyInfo.cs
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.csproj.CoreCompileInputs.cache
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.dll
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\refint\RegistroUsuariosConsola.dll
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.pdb
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\RegistroUsuariosConsola.genruntimeconfig.cache
+C:\Users\daish\OneDrive\Documentos\RegistroUsuariosConsola\obj\Debug\net8.0\ref\RegistroUsuariosConsola.dll
